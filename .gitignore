@@ -1,0 +1,17 @@
+# Local credentials (keep real WiFi & Web passwords out of Git!)
+config.h
+
+# Arduino / PlatformIO build artifacts
+build/
+.pio/
+*.bin
+*.elf
+*.map
+*.hex
+
+# Editor & OS files
+.vscode/
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak

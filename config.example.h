@@ -1,19 +1,20 @@
 #pragma once
 
 // ============================================================================
-// PROJECT CONFIG: AESI - TOSHIBA CNC WIFI-TO-USB BRIDGE (Freenove FNK0104S)
+// PROJECT CONFIG TEMPLATE: AESI - TOSHIBA CNC WIFI-TO-USB BRIDGE (FNK0104S)
+// Copy this file to "config.h" and fill in your real WiFi & Web credentials.
 // ============================================================================
 
 // --- 1. LOCAL WIFI SETTINGS ---
-// Enter your shop's local WiFi SSID and password:
-#define WIFI_SSID       "My Kin"
-#define WIFI_PASSWORD   "th921621"
+// Enter your local WiFi SSID and password:
+#define WIFI_SSID              "YOUR_WIFI_SSID"
+#define WIFI_PASSWORD          "YOUR_WIFI_PASSWORD"
 
 // Auto-reconnect interval when WiFi connection is lost (milliseconds)
 #define WIFI_RETRY_INTERVAL_MS 10000
 
 // Local mDNS hostname (accessible at http://aesi-toshiba.local)
-#define MDNS_HOSTNAME   "aesi-toshiba"
+#define MDNS_HOSTNAME          "aesi-toshiba"
 
 // --- 2. DISPLAY & TOUCH ENABLE SWITCHES ---
 // Set to 1 to enable the 4.0" TFT display and FT6336U capacitive touch.
@@ -59,4 +60,4 @@
 // Set WEB_AUTH_ENABLED to true to require login before accessing/uploading files
 #define WEB_AUTH_ENABLED true
 #define WEB_AUTH_USER    "admin"
-#define WEB_AUTH_PASS    "123456"
+#define WEB_AUTH_PASS    "change_me"
